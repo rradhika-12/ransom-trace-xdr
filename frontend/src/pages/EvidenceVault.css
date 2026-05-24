@@ -1,0 +1,276 @@
+.vault-page {
+
+  min-height: 100vh;
+
+  padding: 30px;
+
+  background:
+    radial-gradient(circle at top,#05070d,#020617);
+
+  color: white;
+}
+
+.vault-header {
+
+  margin-bottom: 35px;
+}
+
+.vault-header h1 {
+
+  margin: 0;
+
+  font-size: 42px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff1744,
+      #00e5ff
+    );
+
+  -webkit-background-clip: text;
+
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.vault-header p {
+
+  color: #94a3b8;
+
+  margin-top: 12px;
+
+  line-height: 1.7;
+}
+
+.vault-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(420px, 1fr));
+
+  gap: 28px;
+}
+
+.vault-card {
+
+  background:
+    rgba(8,12,20,0.96);
+
+  border:
+    1px solid rgba(255,255,255,0.05);
+
+  border-radius: 24px;
+
+  padding: 24px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  transition: 0.35s;
+}
+
+.vault-card:hover {
+
+  transform:
+    translateY(-5px)
+    scale(1.01);
+}
+
+.vault-card.low {
+
+  border-color: #00e5ff;
+}
+
+.vault-card.medium {
+
+  border-color: #ff9800;
+}
+
+.vault-card.high {
+
+  border-color: #ff5722;
+}
+
+.vault-card.critical {
+
+  border-color: #ff1744;
+
+  box-shadow:
+    0 0 40px rgba(255,0,0,0.45);
+
+  animation:
+    evidenceDanger 1.8s infinite;
+}
+
+.vault-top {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.vault-stage {
+
+  margin-top: 8px;
+
+  color: #00e5ff;
+}
+
+.vault-badge {
+
+  padding: 6px 14px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  text-transform: uppercase;
+}
+
+.vault-badge.low {
+
+  background: #00e5ff;
+}
+
+.vault-badge.medium {
+
+  background: #ff9800;
+}
+
+.vault-badge.high {
+
+  background: #ff5722;
+}
+
+.vault-badge.critical {
+
+  background: #ff1744;
+}
+
+.vault-info-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+
+  gap: 16px;
+}
+
+.vault-info-grid span {
+
+  color: #94a3b8;
+
+  font-size: 12px;
+}
+
+.vault-info-grid p {
+
+  margin: 6px 0 0;
+
+  color: white;
+}
+
+.vault-hash {
+
+  margin-top: 22px;
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  background:
+    rgba(255,255,255,0.04);
+
+  border:
+    1px solid rgba(255,255,255,0.06);
+}
+
+.vault-hash span {
+
+  color: #94a3b8;
+
+  font-size: 12px;
+}
+
+.vault-hash p {
+
+  margin-top: 10px;
+
+  font-family: monospace;
+
+  color: #00ff99;
+
+  word-break: break-all;
+}
+
+.vault-detection {
+
+  margin-top: 20px;
+
+  color: #cbd5e1;
+
+  line-height: 1.6;
+}
+
+.vault-signature {
+
+  margin-top: 18px;
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  background:
+    rgba(255,23,68,0.08);
+
+  border:
+    1px solid rgba(255,23,68,0.18);
+
+  color: #ff9db0;
+
+  line-height: 1.6;
+}
+
+.vault-empty {
+
+  padding: 24px;
+
+  border-radius: 18px;
+
+  background:
+    rgba(255,255,255,0.04);
+
+  color: #94a3b8;
+}
+
+@keyframes evidenceDanger {
+
+  0% {
+
+    box-shadow:
+      0 0 25px rgba(255,0,0,0.2);
+  }
+
+  50% {
+
+    box-shadow:
+      0 0 70px rgba(255,0,0,0.7);
+  }
+
+  100% {
+
+    box-shadow:
+      0 0 25px rgba(255,0,0,0.2);
+  }
+}

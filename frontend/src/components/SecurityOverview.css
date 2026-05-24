@@ -1,0 +1,77 @@
+.security-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 20px;
+
+  margin-top: 20px;
+}
+
+.metric-card {
+
+  background: rgba(15, 23, 42, 0.9);
+
+  border-radius: 20px;
+
+  padding: 25px;
+
+  color: white;
+
+  box-shadow:
+    0 0 20px rgba(0,0,0,0.3);
+
+  transition: 0.3s ease;
+}
+
+.metric-card:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 0 30px rgba(255,255,255,0.08);
+}
+
+.metric-card h1 {
+
+  font-size: 42px;
+
+  margin: 15px 0;
+}
+
+.metric-card span {
+
+  color: #94a3b8;
+}
+
+.metric-card.danger {
+
+  border-left: 5px solid #ff1744;
+}
+
+.metric-card.warning {
+
+  border-left: 5px solid #ff9800;
+}
+
+.metric-card.success {
+
+  border-left: 5px solid #00c853;
+}
+
+.chart-card {
+
+  grid-column: span 2;
+
+  background: rgba(15, 23, 42, 0.95);
+
+  border-radius: 20px;
+
+  padding: 20px;
+
+  min-height: 320px;
+
+  color: white;
+}

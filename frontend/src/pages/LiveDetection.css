@@ -1,0 +1,223 @@
+.live-page {
+
+  min-height: 100vh;
+
+  padding: 30px;
+
+  background:
+    radial-gradient(circle at top,#07111f,#020617);
+
+  color: white;
+}
+
+.live-header {
+
+  margin-bottom: 30px;
+}
+
+.live-header h1 {
+
+  margin: 0;
+
+  font-size: 42px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #00e5ff,
+      #ff1744
+    );
+
+  -webkit-background-clip: text;
+
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.live-header p {
+
+  color: #94a3b8;
+
+  margin-top: 12px;
+}
+
+.live-controls {
+
+  display: flex;
+
+  gap: 18px;
+
+  margin-bottom: 30px;
+}
+
+.live-search,
+.live-select {
+
+  background:
+    rgba(10,15,25,0.95);
+
+  border:
+    1px solid rgba(255,255,255,0.06);
+
+  border-radius: 14px;
+
+  padding: 14px 18px;
+
+  color: white;
+
+  font-size: 14px;
+}
+
+.live-search {
+
+  flex: 1;
+}
+
+.live-events-grid {
+
+  display: grid;
+
+  gap: 24px;
+}
+
+.live-card {
+
+  background:
+    rgba(10,15,25,0.95);
+
+  border:
+    1px solid rgba(255,255,255,0.05);
+
+  border-radius: 22px;
+
+  padding: 22px;
+
+  transition: 0.35s;
+}
+
+.live-card:hover {
+
+  transform:
+    translateY(-4px)
+    scale(1.01);
+}
+
+.live-card.low {
+
+  border-color: #00e5ff;
+}
+
+.live-card.medium {
+
+  border-color: #ff9800;
+}
+
+.live-card.high {
+
+  border-color: #ff5722;
+}
+
+.live-card.critical {
+
+  border-color: #ff1744;
+
+  box-shadow:
+    0 0 30px rgba(255,0,0,0.35);
+}
+
+.live-card-top {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.live-stage {
+
+  margin-top: 8px;
+
+  color: #00e5ff;
+}
+
+.live-badge {
+
+  padding: 6px 14px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  text-transform: uppercase;
+}
+
+.live-badge.low {
+
+  background: #00e5ff;
+}
+
+.live-badge.medium {
+
+  background: #ff9800;
+}
+
+.live-badge.high {
+
+  background: #ff5722;
+}
+
+.live-badge.critical {
+
+  background: #ff1744;
+}
+
+.live-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+
+  gap: 16px;
+}
+
+.live-grid span {
+
+  color: #94a3b8;
+
+  font-size: 12px;
+}
+
+.live-grid p {
+
+  margin: 6px 0 0;
+
+  color: white;
+}
+
+.live-detection {
+
+  margin-top: 20px;
+
+  color: #cbd5e1;
+
+  line-height: 1.6;
+}
+
+.live-empty {
+
+  padding: 24px;
+
+  border-radius: 18px;
+
+  background:
+    rgba(255,255,255,0.04);
+
+  color: #94a3b8;
+}
